@@ -5,6 +5,14 @@
 •	python编辑器或IDE
 软件获取
 我提供了一个onebox链接：
+behave==1.2.5
+nose==1.3.7
+parse==1.6.6
+parse-type==0.3.4
+requests==2.8.1
+selenium==2.48.0
+six==1.10.0
+Appium-Python-Client==0.22
 下面的步骤里提到的软件这里都有提供
 安装python环境以及相关框架
 我们选择的是python 3.x版本，此版本对中文支持较2.x版本更好。python安装完毕之后，还需要安装selenium的pyhton binding和BDD框架behave。安装流程如下：
